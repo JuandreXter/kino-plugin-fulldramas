@@ -1,7 +1,7 @@
 // FullDramas — Catálogo de dramas asiáticos conectado al servidor de JuanResolve.
 
 const PLUGIN_ID = "fulldramas";
-const VERSION = "1.0.5";
+const VERSION = "1.0.6";
 const PUERTA = "https://juandrexter.dev.ar/api/fulldramas";
 
 const ROW_SIZE = 60;
@@ -18,7 +18,7 @@ const JRLE_ACK_KEY = "jrle:ackVersion";
 const JRLE_LATEST_URL =
   "https://github.com/JuandreXter/kino-plugin-lat-add/releases/download/engine-v1.0.0/latest.json";
 const JRLE_FALLBACK_APK =
-  "https://github.com/JuandreXter/kino-plugin-lat-add/releases/download/engine-v1.0.10/JuanResolveLocalEngine.apk";
+  "https://github.com/JuandreXter/kino-plugin-lat-add/releases/download/engine-v1.0.11/JuanResolveLocalEngine.apk";
 
 const CATALOGS = [
   { key: "kdrama", type: "series", id: "dramas_kdrama", title: "K-Dramas", genre: "kdrama", search: true },
