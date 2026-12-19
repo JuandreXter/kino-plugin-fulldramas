@@ -1,7 +1,7 @@
 {
   "id": "fulldramas",
   "name": "FullDramas",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "apiVersion": 35,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -65,6 +65,6 @@
   },
   "signature": {
     "authorKey": "0036d8031405ef39f52a4c120617f46a8db166fa23867367f7ae68360f7e31cd",
-    "value": "016803a2f8ee7b2ca7011a05ddb8f1175eec8763493cc606269b83b753b69968d99237994d714b09961353986c475d109fe542b9a416a6f06097badf81d82e08"
+    "value": "bfa38e282a84e1b87e482f04087a3a3bfa928f27db00c4cf2f70d605eefa9239d8d44e75ebb54e54fabe53018075115d17524a244c31bc61b7b6151298d66d0c"
   }
 }

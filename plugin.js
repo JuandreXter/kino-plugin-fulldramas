@@ -1,7 +1,7 @@
 // FullDramas — Catálogo de dramas asiáticos conectado al servidor de JuanResolve.
 
 const PLUGIN_ID = "fulldramas";
-const VERSION = "1.0.4";
+const VERSION = "1.0.5";
 const PUERTA = "https://juandrexter.dev.ar/api/fulldramas";
 
 const ROW_SIZE = 60;
