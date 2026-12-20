@@ -1,7 +1,7 @@
 {
   "id": "fulldramas",
   "name": "FullDramas",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "apiVersion": 35,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -25,8 +25,8 @@
   "externalResolver": {
     "package": "com.juanresolve.localengine",
     "apk": {
-      "url": "https://github.com/JuandreXter/kino-plugin-lat-add/releases/download/engine-v1.0.11/JuanResolveLocalEngine.apk",
-      "sha256": "c086385386efa8fa63cfddb51f5c227104506f33e4704089fe025e0767dc01db",
+      "url": "https://github.com/JuandreXter/kino-plugin-lat-add/releases/download/engine-v1.0.12/JuanResolveLocalEngine.apk",
+      "sha256": "9d37f2c2bff95946120d07744c54e2a8df7555fcddae7edb4893f24dcac335df",
       "label": "JuanResolve Local Engine"
     }
   },
@@ -65,6 +65,6 @@
   },
   "signature": {
     "authorKey": "0036d8031405ef39f52a4c120617f46a8db166fa23867367f7ae68360f7e31cd",
-    "value": "f488954c0239affdd9b540c09fb302ef5f741a0c7d7d1d654f92591fa6bf72e8713b464ba121a87d178c204ca838a8ce64d03418dc6d41b39bea96bfe7e1b807"
+    "value": "12bc96da45dfecb7c494eaa4ebf63ee4143e5b9dfcf46b8148281667df4085f7745c8e15e885a50e7ff1f02a1a65c6f107bfcea6489c286eb7a8a38bbfc0dc02"
   }
 }
